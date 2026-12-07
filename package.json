@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/datacloud-ts-dataloader-batcher",
+  "version": "1.0.0",
+  "description": "Microtask `queueMicrotask` key coalescer eliminating N+1 database lookups per tick.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
